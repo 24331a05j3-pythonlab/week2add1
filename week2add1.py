@@ -1,0 +1,5 @@
+p=float(input("enter the  principal amount value:"))
+r=float(input(" enter the annual interest rate value:"))
+n=float(input("enter the  loan tenure (in months) value:"))
+emi=(p*r*((1+r)**n))/(((1+r)**n)-1)
+print("emi value is :",emi)
